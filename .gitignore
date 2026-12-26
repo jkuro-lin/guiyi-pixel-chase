@@ -1,0 +1,9 @@
+/dist/
+/test/*.png
+/art/生成记录.md
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
